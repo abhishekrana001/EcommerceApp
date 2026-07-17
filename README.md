@@ -124,3 +124,7 @@ Favorites
 ![Favorites](screenshots/Favorites.jpeg) 
 |
 
+## Demo Video
+
+[Watch the app demo here](https://drive.google.com/file/d/1c3WOpLiV4Az68UY3u0vXF-dIcPnQfFGt/view?usp=sharing)
+
