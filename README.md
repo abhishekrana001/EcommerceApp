@@ -87,3 +87,40 @@ service firebase.storage {
 ## Notes
 - This project was generated as a complete, ready-to-open Android Studio project. Since it wasn't built inside Android Studio itself, please do a Gradle sync on first open and resolve any dependency-version bumps IDE tooling suggests.
 - Add your own `google-services.json` before running — the app will crash on launch without it (Firebase requires this file to initialize).
+
+## Screenshots
+
+| 
+Login
+|
+Register
+|
+Home
+|
+|---------------------------------|---|---|
+| 
+![Login.jpeg](screenshots/Login.jpeg)
+|
+![Register](screenshots/Register.jpeg)
+|
+![Home](screenshots/Home.jpeg)
+|
+
+|
+Product Details
+|
+Upload Product
+|
+Favorites
+|
+
+|---|---|---|
+
+| 
+![Details](screenshots/ProductDetails.jpeg)
+| 
+![Upload](screenshots/UploadProduct.jpeg)
+| 
+![Favorites](screenshots/Favorites.jpeg) 
+|
+
